@@ -1,0 +1,79 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Manrope', sans-serif;
+    background-color: hsl(218, 23%, 16%);
+    color: hsl(193, 38%, 86%);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.advice-card {
+    background-color: hsl(217, 19%, 24%);
+    padding: 2rem;
+    border-radius: 10px;
+    text-align: center;
+    width: 350px;
+}
+
+.advice-card h1 {
+    font-size: 0.75rem;
+    color: hsl(150, 100%, 66%);
+    margin-bottom: 1rem;
+    letter-spacing: 3px;
+}
+
+img.divider {
+    margin: 1.5rem 0;
+    width: 100%;
+}
+
+.advice {
+    font-size: 1.5rem;
+    margin-bottom: 1.5rem;
+    line-height: 1.2;
+}
+
+.btn{
+    background-color: hsl(150, 100%, 66%);
+    border: none;
+    border-radius: 50%;
+    padding: 1rem;
+    cursor: pointer;
+    
+    /* transition: background-color 0.3s ease; */
+}
+.btn:hover {
+    background-color: hsl(150, 100%, 56%);
+    box-shadow: 0 0 15px hsl(150, 100%, 66%);
+    scale: 1.1;
+}
+.btn img {
+    width: 20px;
+    height: 20px;
+}
+
+.btn{
+    position: relative;
+    top: 20px;
+}
+
+@media (max-width: 768px) {
+    .advice-card {
+        width: 90%;
+        padding: 1.5rem;
+    }
+
+    .advice {
+    font-size: 1.5rem;
+    margin-bottom: 1.5rem;
+    line-height: 1.2;
+    }
+}
